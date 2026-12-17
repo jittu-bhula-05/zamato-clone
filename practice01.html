@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+    background:
+        radial-gradient(circle at top left, #253c78, transparent 40%),
+        radial-gradient(circle at bottom right, #542d83, transparent 40%),
+        #0b1020;
+}
+
+/* Main form */
+
+form {
+    width: 100%;
+    max-width: 550px;
+    padding: 40px;
+    background: rgba(21, 29, 53, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 22px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+    animation: appear 0.8s ease;
+}
+
+/* Form animation */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Form sections */
+
+form div {
+    margin-bottom: 22px;
+}
+
+/* Heading */
+
+h2 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+h4 {
+    color: #dce5ff;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 14px;
+}
+
+/* Labels */
+
+label {
+    display: inline-block;
+    color: #dce5ff;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 9px;
+}
+
+/* Input and select fields */
+
+input:not([type="radio"]),
+select {
+    width: 100%;
+    padding: 13px 15px;
+    background: #202b47;
+    color: #ffffff;
+    border: 1px solid #35466b;
+    border-radius: 10px;
+    outline: none;
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+/* Placeholder */
+
+input::placeholder {
+    color: #8492b6;
+}
+
+/* Focus effects */
+
+input:focus,
+select:focus {
+    border-color: #8295ff;
+    background: #253353;
+    box-shadow: 0 0 12px rgba(104, 121, 237, 0.25);
+}
+
+/* Dropdown options */
+
+select option {
+    background: #202b47;
+    color: white;
+}
+
+/* Radio buttons */
+
+input[type="radio"] {
+    accent-color: #8295ff;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+input[type="radio"] + label {
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+/* Submit button */
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #6879ed, #9259d6);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(104, 121, 237, 0.25);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(104, 121, 237, 0.4);
+    background: linear-gradient(135deg, #8295ff, #a66bea);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Mobile responsive */
+
+@media (max-width: 500px) {
+    form {
+        padding: 25px 20px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+    <form action="IMAGES.HTML">
+        <div>
+            <label for="Name"> name </label>
+            <input id="Name" type="text" placeholder="enter name">
+        </div>
+        <div>
+            <label for="phone"> phone</label>
+            <input id="phone" type="tel" placeholder="enter a mo no">
+        </div>
+        <div>
+            <label for="email">email</label>
+            <input id="email" type="email" placeholder="enter gmail id">
+
+        </div>
+        <div>
+            <label for="date of birth"> date of birth</label>
+            <input id="date of birth" type="date" placeholder="enter dob" required>
+
+        </div>
+        <div>
+            <label for="password">password</label>
+            <input id="password" type="password" placeholder="enter a password" required>
+        </div>
+        <div>
+            <label for="gender">Gender</label>
+            <select id="gender" required>
+                <option value="" disable select>select</option>
+                <option value="male">Male</option>
+                <option value="female">female</option>
+                <option value="other">other</option>
+            </select>
+        </div>
+        <div>
+            <label for="category">category</label>
+            <select id="category" required>
+                <option value="">select</option>
+                <option value="general">general</option>
+                <option value="obc">obc</option>
+                <option value="sc">sc</option>
+                <option value="st">st</option>
+            </select>
+        </div>
+        <div>
+            <h4> which subscription do want to prefer</h4>
+            <input id="basic" type="radio" name="sup" value="basic">
+            <label for="basic">Basic</label>
+            <input id="premium" type="radio" name="sup" value="premium">
+            <label for="premium">premium</label>
+            <input id="vip" type="radio" name="sup" value="vip">
+            <label for="vip">vip</label>
+        </div>
+        <div>
+            <label for="subscription">subscription</label>
+            <select id="subscription" required>
+                <option value="">select </option>
+                <option value="basic">basic</option>
+                <option value="premium">premium</option>
+                <option value="vip">vip</option>
+            </select>
+
+        </div>
+        <div>
+
+            <button type="submit">submit</button>
+
+        </div>
+
+    </form>
+</body>
+
+</html>

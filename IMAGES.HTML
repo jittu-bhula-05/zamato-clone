@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>images</title>
+    <style>
+        
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #123b27, transparent 45%),
+        #050a08;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+/* Main heading */
+
+h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(35px, 7vw, 55px);
+    color: #00ff88;
+    letter-spacing: 8px;
+    text-shadow:
+        0 0 10px #00ff88,
+        0 0 25px #00ff88,
+        0 0 50px #00ff88;
+    margin-bottom: 35px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #00ff88;
+    }
+    to {
+        text-shadow:
+            0 0 20px #00ff88,
+            0 0 40px #00ff88;
+    }
+}
+
+/* Image title */
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: #00ff88;
+    font-size: 22px;
+    margin-bottom: 18px;
+    letter-spacing: 3px;
+}
+
+/* Image */
+
+img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border: 2px solid #00ff88;
+    border-radius: 15px;
+    box-shadow:
+        0 0 15px rgba(0, 255, 136, 0.5),
+        0 0 35px rgba(0, 255, 136, 0.2);
+    transition: 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px #00ff88;
+}
+
+/* Form */
+
+form {
+    width: 100%;
+    max-width: 400px;
+    background: rgba(15, 30, 23, 0.9);
+    border: 1px solid rgba(0, 255, 136, 0.4);
+    border-radius: 18px;
+    padding: 25px;
+    margin-top: 30px;
+    box-shadow: 0 10px 35px rgba(0, 255, 136, 0.12);
+}
+
+/* Subscription heading */
+
+h4 {
+    color: #00ff88;
+    font-size: 16px;
+    margin-bottom: 22px;
+    text-align: center;
+}
+
+/* Radio buttons */
+
+input[type="radio"] {
+    accent-color: #00ff88;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+label {
+    color: #e0ffeF;
+    margin-right: 15px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Radio hover */
+
+label:hover {
+    color: #00ff88;
+}
+
+/* Button */
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    border: 1px solid #00ff88;
+    border-radius: 8px;
+    background: #00ff88;
+    color: #04120a;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: transparent;
+    color: #00ff88;
+    box-shadow: 0 0 20px #00ff88;
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+/* Mobile responsive */
+
+@media (max-width: 480px) {
+    h1 {
+        letter-spacing: 4px;
+    }
+
+    form {
+        padding: 20px 15px;
+    }
+
+    label {
+        margin-right: 8px;
+        font-size: 12px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+    <h1>HACKERS</h1>
+    <h2>pic 1 </h2>
+    <img src="hacker.jpg" alt="Hacker" width="300" height="300">
+    <form action="home.html">
+        <div>
+            <h4> which subscription do want to prefer</h4>
+            <input id="basic" type="radio" name="sup" value="basic">
+            <label for="basic">Basic</label>
+            <input id="premium" type="radio" name="sup" value="premium">
+            <label for="premium">premium</label>
+            <input id="vip" type="radio" name="sup" value="vip">
+            <label for="vip">vip</label>
+        </div>
+        <div>
+            <button type="submit">next</button>
+        </div>
+    </form>
+
+</html>
